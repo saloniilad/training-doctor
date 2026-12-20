@@ -1,6 +1,7 @@
 """Chaos engineering for training: inject realistic failures on purpose, then see
 whether they are caught. Each fault fires once, the first time training reaches its step."""
 import math
+import random
 
 import torch
 from dataclasses import dataclass
@@ -84,3 +85,43 @@ class FaultInjector:
             self._stall_left, self._stall_s = f.duration - 1, f.mag()
             return self._stall_s
         return 0.0
+
+
+# ---------------------------------------------------------------------------------------
+# Randomized fault schedules (used by `demo --randomize-faults`): each seed draws its own
+# fault steps, magnitudes and stall length, so results no longer depend on one hand-picked
+# schedule. Magnitudes are sampled log-uniformly, roughly 0.3x to 3x of DEFAULT_MAGNITUDE.
+# ---------------------------------------------------------------------------------------
+FAULT_RANGES = {
+    "loss_spike": (3e2, 3e3),
+    "grad_explode": (3e3, 3e4),
+    "data_stall": (0.02, 0.06),     # seconds per slow fetch
+    "lr_blowup": (15.0, 100.0),
+    "weight_corrupt": (3e2, 3e3),
+}
+STALL_DURATION = (20, 60)           # number of slow fetches
+
+
+def random_fault(kind: str, step: int, rng: random.Random) -> Fault:
+    mag = None
+    if kind in FAULT_RANGES:
+        lo, hi = FAULT_RANGES[kind]
+        mag = math.exp(rng.uniform(math.log(lo), math.log(hi)))
+    dur = rng.randint(*STALL_DURATION) if kind == "data_stall" else 1
+    return Fault(kind, step, mag, dur)
+
+
+def random_single(kind: str, total_steps: int, rng: random.Random) -> Fault:
+    """One fault at a random step in the middle 70% of the run."""
+    return random_fault(kind, rng.randint(int(0.15 * total_steps), int(0.85 * total_steps)), rng)
+
+
+def random_combined(total_steps: int, rng: random.Random, kinds=FAULT_KINDS) -> List[Fault]:
+    """All fault kinds in one run, in random order. The run is split into equal slots and each
+    fault lands in the middle 60% of its slot, so faults never pile up on the same few steps."""
+    order = list(kinds)
+    rng.shuffle(order)
+    lo, hi = 0.12 * total_steps, 0.90 * total_steps
+    w = (hi - lo) / len(order)
+    return [random_fault(k, int(rng.uniform(lo + i * w + 0.2 * w, lo + (i + 1) * w - 0.2 * w)), rng)
+            for i, k in enumerate(order)]

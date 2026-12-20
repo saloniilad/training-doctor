@@ -1,0 +1,6126 @@
+{
+  "steps": 800,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_seeds": 10,
+  "randomize_faults": true,
+  "stat_notes": "std = sample std (n-1); ci95 = half-width of a 95% Student-t interval of the mean; non-finite values are excluded from mean/std and counted in n_nan",
+  "overhead_ms_per_step": {
+    "mean": 0.44187963748845505,
+    "std": 0.16996481316674622,
+    "ci95": 0.1215770557487064,
+    "n": 10,
+    "n_total": 10,
+    "n_nan": 0,
+    "min": 0.1943739374866027,
+    "max": 0.6095481875007636
+  },
+  "clean": {
+    "baseline": {
+      "step_goodput": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_goodput": {
+        "mean": 0.9417433867791962,
+        "std": 0.00700229901859824,
+        "ci95": 0.005008794951682339,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.9371217493722606,
+        "max": 0.9555627660817154
+      },
+      "acc": {
+        "mean": 0.92568359375,
+        "std": 0.017289109864466676,
+        "ci95": 0.012367024884001258,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.8955078125,
+        "max": 0.95703125
+      },
+      "loss": {
+        "mean": 0.2505540207028389,
+        "std": 0.05516694555058697,
+        "ci95": 0.039461313725621186,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.14842809736728668,
+        "max": 0.34071657061576843
+      },
+      "iterations": {
+        "mean": 800.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 800.0,
+        "max": 800.0
+      },
+      "skipped_updates": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rollbacks": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "lr_fixes": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "stall_mitigations": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "checkpoints": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "interventions": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "doctor": {
+      "step_goodput": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_goodput": {
+        "mean": 0.7649978296392417,
+        "std": 0.0376106401596343,
+        "ci95": 0.02690316195591846,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.7244302913438198,
+        "max": 0.8137988423957542
+      },
+      "acc": {
+        "mean": 0.92568359375,
+        "std": 0.017289109864466676,
+        "ci95": 0.012367024884001258,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.8955078125,
+        "max": 0.95703125
+      },
+      "loss": {
+        "mean": 0.2505540207028389,
+        "std": 0.05516694555058697,
+        "ci95": 0.039461313725621186,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.14842809736728668,
+        "max": 0.34071657061576843
+      },
+      "iterations": {
+        "mean": 800.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 800.0,
+        "max": 800.0
+      },
+      "skipped_updates": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rollbacks": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "lr_fixes": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "stall_mitigations": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "checkpoints": {
+        "mean": 17.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 17.0,
+        "max": 17.0
+      },
+      "interventions": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "false_interventions": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "false_interventions_per_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "identical_acc_seeds": 10
+  },
+  "headline": {
+    "baseline": {
+      "step_goodput": {
+        "mean": 0.23475000000000001,
+        "std": 0.05859406018436416,
+        "ci95": 0.041912753521452156,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.1675,
+        "max": 0.325
+      },
+      "time_goodput": {
+        "mean": 0.09865266594945146,
+        "std": 0.054981200658527185,
+        "ci95": 0.03932844906571752,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.04087858311678916,
+        "max": 0.2077756739831337
+      },
+      "acc": {
+        "mean": 0.25,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.25,
+        "max": 0.25
+      },
+      "loss": {
+        "mean": null,
+        "std": null,
+        "ci95": null,
+        "n": 0,
+        "n_total": 10,
+        "n_nan": 10,
+        "min": null,
+        "max": null
+      },
+      "iterations": {
+        "mean": 800.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 800.0,
+        "max": 800.0
+      },
+      "skipped_updates": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rollbacks": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "lr_fixes": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "stall_mitigations": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "checkpoints": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "interventions": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "doctor": {
+      "step_goodput": {
+        "mean": 0.968656691582823,
+        "std": 0.019909995971600262,
+        "ci95": 0.014241763604452676,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.9411764705882353,
+        "max": 0.9937888198757764
+      },
+      "time_goodput": {
+        "mean": 0.6449680848881016,
+        "std": 0.045566010443368325,
+        "ci95": 0.03259369565207979,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.599280448441353,
+        "max": 0.7220617796217182
+      },
+      "acc": {
+        "mean": 0.92998046875,
+        "std": 0.022130868481882265,
+        "ci95": 0.01583036971628613,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.8857421875,
+        "max": 0.9619140625
+      },
+      "loss": {
+        "mean": 0.22059502005577086,
+        "std": 0.06166912589748803,
+        "ci95": 0.044112370187218246,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.13673998415470123,
+        "max": 0.33096832036972046
+      },
+      "iterations": {
+        "mean": 826.2,
+        "std": 16.97579976842852,
+        "ci95": 12.142911914363868,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 805.0,
+        "max": 850.0
+      },
+      "skipped_updates": {
+        "mean": 2.9,
+        "std": 0.31622776601683794,
+        "ci95": 0.22619999999999998,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 2.0,
+        "max": 3.0
+      },
+      "rollbacks": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "lr_fixes": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "stall_mitigations": {
+        "mean": 2.0,
+        "std": 0.816496580927726,
+        "ci95": 0.5840458886080784,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "checkpoints": {
+        "mean": 16.4,
+        "std": 0.699205898780101,
+        "ci95": 0.5001470183855943,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 15.0,
+        "max": 17.0
+      },
+      "interventions": {
+        "mean": 6.9,
+        "std": 0.8755950357709131,
+        "ci95": 0.6263194392640228,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 6.0,
+        "max": 8.0
+      }
+    },
+    "acc_gap_vs_clean": {
+      "mean": -0.004296875,
+      "std": 0.008453519707359079,
+      "ci95": 0.006046863568908769,
+      "n": 10,
+      "n_total": 10,
+      "n_nan": 0,
+      "min": -0.017578125,
+      "max": 0.009765625
+    },
+    "doctor_events_seed0": [
+      {
+        "step": 133,
+        "kinds": [
+          "param_blowup"
+        ],
+        "action": "rollback",
+        "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 100, lr scale now 0.5]"
+      },
+      {
+        "step": 244,
+        "kinds": [
+          "lr_drift"
+        ],
+        "action": "restore_lr",
+        "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+      },
+      {
+        "step": 300,
+        "kinds": [
+          "loss_plateau"
+        ],
+        "action": "advisory",
+        "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+      },
+      {
+        "step": 341,
+        "kinds": [
+          "grad_explosion"
+        ],
+        "action": "skip_update",
+        "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+      },
+      {
+        "step": 466,
+        "kinds": [
+          "nan_grad"
+        ],
+        "action": "skip_update",
+        "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+      },
+      {
+        "step": 544,
+        "kinds": [
+          "loss_spike",
+          "grad_explosion"
+        ],
+        "action": "skip_update",
+        "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+      },
+      {
+        "step": 682,
+        "kinds": [
+          "data_stall"
+        ],
+        "action": "reuse_last_batch",
+        "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+      },
+      {
+        "step": 708,
+        "kinds": [
+          "data_stall"
+        ],
+        "action": "reuse_last_batch",
+        "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+      },
+      {
+        "step": 757,
+        "kinds": [
+          "loss_plateau"
+        ],
+        "action": "advisory",
+        "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+      }
+    ]
+  },
+  "one_fault": [
+    {
+      "fault": "loss_spike",
+      "base": {
+        "step_goodput": {
+          "mean": 0.561,
+          "std": 0.2456551614221312,
+          "ci95": 0.17571890733569337,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.22625,
+          "max": 1.0
+        },
+        "time_goodput": {
+          "mean": 0.5010509818368133,
+          "std": 0.23311582203711895,
+          "ci95": 0.1667494275059597,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.197237254340649,
+          "max": 0.9464468627724513
+        },
+        "acc": {
+          "mean": 0.38896484375,
+          "std": 0.21495126827465574,
+          "ci95": 0.15375619129263365,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.2197265625,
+          "max": 0.9248046875
+        },
+        "loss": {
+          "mean": 1.2084624975919724,
+          "std": 0.3652508671399719,
+          "ci95": 0.26126657752963556,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.22123083472251892,
+          "max": 1.4214866161346436
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "interventions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "doc": {
+        "step_goodput": {
+          "mean": 0.9988764044943821,
+          "std": 0.000394791218497926,
+          "ci95": 0.00028239700374531904,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.9987515605493134,
+          "max": 1.0
+        },
+        "time_goodput": {
+          "mean": 0.7557634665972917,
+          "std": 0.04220114181412792,
+          "ci95": 0.030186780871884134,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.7210090568202127,
+          "max": 0.827838083189093
+        },
+        "acc": {
+          "mean": 0.9248046875,
+          "std": 0.01741460400403028,
+          "ci95": 0.012456791746433495,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.89453125,
+          "max": 0.95703125
+        },
+        "loss": {
+          "mean": 0.2514015808701515,
+          "std": 0.05756618821615214,
+          "ci95": 0.04117750929499426,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.14420074224472046,
+          "max": 0.34252896904945374
+        },
+        "iterations": {
+          "mean": 800.9,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 801.0
+        },
+        "skipped_updates": {
+          "mean": 0.9,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 17.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 17.0,
+          "max": 17.0
+        },
+        "interventions": {
+          "mean": 0.9,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "acc_gap": {
+        "mean": 0.00087890625,
+        "std": 0.0021812324958009055,
+        "ci95": 0.0015602513238002428,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": -0.001953125,
+        "max": 0.0048828125
+      },
+      "action": "skip_update (9/10), nothing (1/10)"
+    },
+    {
+      "fault": "grad_explode",
+      "base": {
+        "step_goodput": {
+          "mean": 0.517,
+          "std": 0.17925792249654623,
+          "ci95": 0.12822448382524296,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.215,
+          "max": 0.72375
+        },
+        "time_goodput": {
+          "mean": 0.48446878918673225,
+          "std": 0.2033103315543893,
+          "ci95": 0.14542934536353816,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.1294683990969499,
+          "max": 0.7732701931943913
+        },
+        "acc": {
+          "mean": 0.2486328125,
+          "std": 0.017699475036230868,
+          "ci95": 0.012660562048755215,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.2197265625,
+          "max": 0.267578125
+        },
+        "loss": {
+          "mean": 117.46453546285629,
+          "std": 171.5272506308073,
+          "ci95": 122.69467852681437,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.388196349143982,
+          "max": 555.548828125
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "interventions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "doc": {
+        "step_goodput": {
+          "mean": 0.9987515605493134,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.9987515605493134,
+          "max": 0.9987515605493134
+        },
+        "time_goodput": {
+          "mean": 0.7568539770379699,
+          "std": 0.0390394159559768,
+          "ci95": 0.02792517557984377,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.719399749706288,
+          "max": 0.8283988264783884
+        },
+        "acc": {
+          "mean": 0.92578125,
+          "std": 0.017971580393023778,
+          "ci95": 0.012855200971459044,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.8935546875,
+          "max": 0.958984375
+        },
+        "loss": {
+          "mean": 0.25210386216640474,
+          "std": 0.057984149932186486,
+          "ci95": 0.041476480322610906,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.14490953087806702,
+          "max": 0.35126936435699463
+        },
+        "iterations": {
+          "mean": 801.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 801.0,
+          "max": 801.0
+        },
+        "skipped_updates": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 16.9,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 16.0,
+          "max": 17.0
+        },
+        "interventions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "acc_gap": {
+        "mean": -9.765625e-05,
+        "std": 0.0019230540999663971,
+        "ci95": 0.0013755744566378058,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": -0.0029296875,
+        "max": 0.001953125
+      },
+      "action": "skip_update"
+    },
+    {
+      "fault": "nan_grad",
+      "base": {
+        "step_goodput": {
+          "mean": 0.467875,
+          "std": 0.18024871898142425,
+          "ci95": 0.12893320769127906,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.25375,
+          "max": 0.83625
+        },
+        "time_goodput": {
+          "mean": 0.4523623065924204,
+          "std": 0.18242433883344103,
+          "ci95": 0.13048944425053172,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.24867464839145637,
+          "max": 0.7913044320013609
+        },
+        "acc": {
+          "mean": 0.25,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.25,
+          "max": 0.25
+        },
+        "loss": {
+          "mean": null,
+          "std": null,
+          "ci95": null,
+          "n": 0,
+          "n_total": 10,
+          "n_nan": 10,
+          "min": null,
+          "max": null
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "interventions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "doc": {
+        "step_goodput": {
+          "mean": 0.9987515605493134,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.9987515605493134,
+          "max": 0.9987515605493134
+        },
+        "time_goodput": {
+          "mean": 0.7362198992569764,
+          "std": 0.019522910201772367,
+          "ci95": 0.013964878363672118,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.7214113357277464,
+          "max": 0.7701839583232216
+        },
+        "acc": {
+          "mean": 0.924609375,
+          "std": 0.019129992795319038,
+          "ci95": 0.013683821711186357,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.8896484375,
+          "max": 0.95703125
+        },
+        "loss": {
+          "mean": 0.2521089047193527,
+          "std": 0.05766807621409541,
+          "ci95": 0.04125039051420237,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.14574012160301208,
+          "max": 0.34883901476860046
+        },
+        "iterations": {
+          "mean": 801.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 801.0,
+          "max": 801.0
+        },
+        "skipped_updates": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 16.9,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 16.0,
+          "max": 17.0
+        },
+        "interventions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "acc_gap": {
+        "mean": 0.00107421875,
+        "std": 0.0024982531060351422,
+        "ci95": 0.0017870184509827622,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": -0.001953125,
+        "max": 0.005859375
+      },
+      "action": "skip_update"
+    },
+    {
+      "fault": "data_stall",
+      "base": {
+        "step_goodput": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_goodput": {
+          "mean": 0.4229066938236066,
+          "std": 0.0736347523162546,
+          "ci95": 0.05267146899760191,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.3260885241976803,
+          "max": 0.5632856500934762
+        },
+        "acc": {
+          "mean": 0.92568359375,
+          "std": 0.017289109864466676,
+          "ci95": 0.012367024884001258,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.8955078125,
+          "max": 0.95703125
+        },
+        "loss": {
+          "mean": 0.2505540207028389,
+          "std": 0.05516694555058697,
+          "ci95": 0.039461313725621186,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.14842809736728668,
+          "max": 0.34071657061576843
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "interventions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "doc": {
+        "step_goodput": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_goodput": {
+          "mean": 0.6305755902311632,
+          "std": 0.02229253591514998,
+          "ci95": 0.01594601159639608,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.5791311709109134,
+          "max": 0.6580335948344392
+        },
+        "acc": {
+          "mean": 0.9283203125,
+          "std": 0.020120242317953323,
+          "ci95": 0.01439215433118769,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.88671875,
+          "max": 0.953125
+        },
+        "loss": {
+          "mean": 0.24133149683475494,
+          "std": 0.05726858546353217,
+          "ci95": 0.04096463190130248,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.17904308438301086,
+          "max": 0.34048551321029663
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 2.1,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 2.0,
+          "max": 3.0
+        },
+        "checkpoints": {
+          "mean": 17.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 17.0,
+          "max": 17.0
+        },
+        "interventions": {
+          "mean": 2.1,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 2.0,
+          "max": 3.0
+        }
+      },
+      "acc_gap": {
+        "mean": -0.00263671875,
+        "std": 0.00782672857949996,
+        "ci95": 0.005598515358036661,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": -0.0166015625,
+        "max": 0.0087890625
+      },
+      "action": "reuse_last_batch"
+    },
+    {
+      "fault": "lr_blowup",
+      "base": {
+        "step_goodput": {
+          "mean": 0.53525,
+          "std": 0.1532119084434656,
+          "ci95": 0.10959358226648128,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.31125,
+          "max": 0.77125
+        },
+        "time_goodput": {
+          "mean": 0.49357995741834965,
+          "std": 0.19039327087739402,
+          "ci95": 0.1361896787715136,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.2762568204528521,
+          "max": 0.8195563550215333
+        },
+        "acc": {
+          "mean": 0.2466796875,
+          "std": 0.01370438842284729,
+          "ci95": 0.009802847802691042,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.2275390625,
+          "max": 0.26953125
+        },
+        "loss": {
+          "mean": 1.602115445666843,
+          "std": 0.46983590404348363,
+          "ci95": 0.36114719824142444,
+          "n": 9,
+          "n_total": 10,
+          "n_nan": 1,
+          "min": 1.3877965211868286,
+          "max": 2.8455889225006104
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "interventions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "doc": {
+        "step_goodput": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_goodput": {
+          "mean": 0.7505666373351999,
+          "std": 0.03222759194058959,
+          "ci95": 0.02305262877066022,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.7209501596065585,
+          "max": 0.7958037885922292
+        },
+        "acc": {
+          "mean": 0.92568359375,
+          "std": 0.017289109864466676,
+          "ci95": 0.012367024884001258,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.8955078125,
+          "max": 0.95703125
+        },
+        "loss": {
+          "mean": 0.2505540207028389,
+          "std": 0.05516694555058697,
+          "ci95": 0.039461313725621186,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.14842809736728668,
+          "max": 0.34071657061576843
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 16.9,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 16.0,
+          "max": 17.0
+        },
+        "interventions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "acc_gap": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "action": "restore_lr"
+    },
+    {
+      "fault": "weight_corrupt",
+      "base": {
+        "step_goodput": {
+          "mean": 0.442375,
+          "std": 0.20673927655920202,
+          "ci95": 0.14788209443696182,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.15125,
+          "max": 0.80375
+        },
+        "time_goodput": {
+          "mean": 0.38690884147274973,
+          "std": 0.19834509897708333,
+          "ci95": 0.1418776787179002,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.12620333777469145,
+          "max": 0.7430311839689437
+        },
+        "acc": {
+          "mean": 0.2447265625,
+          "std": 0.014989518636210853,
+          "ci95": 0.010722110705896574,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.2197265625,
+          "max": 0.265625
+        },
+        "loss": {
+          "mean": 104658262.56750116,
+          "std": 313974783.53718704,
+          "ci95": 241341950.2789178,
+          "n": 9,
+          "n_total": 10,
+          "n_nan": 1,
+          "min": 1.3836262226104736,
+          "max": 941924352.0
+        },
+        "iterations": {
+          "mean": 800.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 800.0,
+          "max": 800.0
+        },
+        "skipped_updates": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "interventions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "doc": {
+        "step_goodput": {
+          "mean": 0.9652971586196489,
+          "std": 0.017358274463530853,
+          "ci95": 0.01241649882016246,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.9456264775413712,
+          "max": 0.9962640099626401
+        },
+        "time_goodput": {
+          "mean": 0.7371242592664261,
+          "std": 0.04097134567817828,
+          "ci95": 0.029307098833030537,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.6872376220151153,
+          "max": 0.8013972349168469
+        },
+        "acc": {
+          "mean": 0.92841796875,
+          "std": 0.021201629438499278,
+          "ci95": 0.01516567833177931,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.8935546875,
+          "max": 0.9638671875
+        },
+        "loss": {
+          "mean": 0.22228989601135254,
+          "std": 0.05709289284342258,
+          "ci95": 0.0408389577039688,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.1310112327337265,
+          "max": 0.3077739179134369
+        },
+        "iterations": {
+          "mean": 829.0,
+          "std": 14.809906594348707,
+          "ci95": 10.593632917937073,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 803.0,
+          "max": 846.0
+        },
+        "skipped_updates": {
+          "mean": 0.1,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "rollbacks": {
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lr_fixes": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "stall_mitigations": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "checkpoints": {
+          "mean": 17.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 17.0,
+          "max": 17.0
+        },
+        "interventions": {
+          "mean": 1.1,
+          "std": 0.31622776601683794,
+          "ci95": 0.22619999999999998,
+          "n": 10,
+          "n_total": 10,
+          "n_nan": 0,
+          "min": 1.0,
+          "max": 2.0
+        }
+      },
+      "acc_gap": {
+        "mean": -0.002734375,
+        "std": 0.00630872476321648,
+        "ci95": 0.004512676288405313,
+        "n": 10,
+        "n_total": 10,
+        "n_nan": 0,
+        "min": -0.0146484375,
+        "max": 0.005859375
+      },
+      "action": "rollback (9/10), rollback, skip_update (1/10)"
+    }
+  ],
+  "per_seed": [
+    {
+      "seed": 0,
+      "overhead_ms": 0.3614148124751182,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9555627660817154,
+          "acc": 0.9287109375,
+          "loss": 0.26386600732803345,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.8137988423957542,
+          "acc": 0.9287109375,
+          "loss": 0.26386600732803345,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "weight_corrupt",
+            "step": 133,
+            "magnitude": 819.1240274676047,
+            "duration": 1
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 244,
+            "magnitude": 78.76461176636936,
+            "duration": 1
+          },
+          {
+            "kind": "grad_explode",
+            "step": 341,
+            "magnitude": 12715.574472816112,
+            "duration": 1
+          },
+          {
+            "kind": "nan_grad",
+            "step": 466,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 544,
+            "magnitude": 1641.6092655032542,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 682,
+            "magnitude": 0.03584278779161478,
+            "duration": 46
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 636,
+              "magnitude": 440.244710841688,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 330,
+              "magnitude": 15706.824638867316,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 314,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 469,
+              "magnitude": 0.028489285599205175,
+              "duration": 49
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 467,
+              "magnitude": 15.784459504546385,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 642,
+              "magnitude": 2857.0622892185343,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.1675,
+          "time_goodput": 0.04332541291588171,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.955794504181601,
+          "time_goodput": 0.6068985945897254,
+          "acc": 0.9462890625,
+          "loss": 0.16902892291545868,
+          "iterations": 837,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 2,
+          "checkpoints": 17,
+          "interventions": 7
+        },
+        "events": [
+          {
+            "step": 133,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 100, lr scale now 0.5]"
+          },
+          {
+            "step": 244,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 300,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 341,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 466,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 544,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 682,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 708,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 757,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.795,
+            "time_goodput": 0.734290931881878,
+            "acc": 0.41796875,
+            "loss": 1.4097284078598022,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7333089765955346,
+            "acc": 0.9296875,
+            "loss": 0.26846957206726074,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.41375,
+            "time_goodput": 0.3864730930928053,
+            "acc": 0.2490234375,
+            "loss": 20.04766082763672,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7984614718103482,
+            "acc": 0.931640625,
+            "loss": 0.2657131552696228,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.3925,
+            "time_goodput": 0.3676147886856674,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7263761199931552,
+            "acc": 0.9296875,
+            "loss": 0.2688870131969452,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.39803973129976283,
+            "acc": 0.9287109375,
+            "loss": 0.26386600732803345,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6580335948344392,
+            "acc": 0.9453125,
+            "loss": 0.1853523850440979,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.5975,
+            "time_goodput": 0.5537331633976992,
+            "acc": 0.2587890625,
+            "loss": 1.4193353652954102,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7248168770720407,
+            "acc": 0.9287109375,
+            "loss": 0.26386600732803345,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.80375,
+            "time_goodput": 0.7430311839689437,
+            "acc": 0.24609375,
+            "loss": 1.3836262226104736,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9489916963226572,
+            "time_goodput": 0.7841954090504811,
+            "acc": 0.943359375,
+            "loss": 0.18682336807250977,
+            "iterations": 843,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "overhead_ms": 0.26755837499820245,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9381315950061603,
+          "acc": 0.923828125,
+          "loss": 0.22945763170719147,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7282641179285096,
+          "acc": 0.923828125,
+          "loss": 0.22945763170719147,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "lr_blowup",
+            "step": 148,
+            "magnitude": 37.756683425304466,
+            "duration": 1
+          },
+          {
+            "kind": "nan_grad",
+            "step": 255,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 336,
+            "magnitude": 695.3873261687263,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 432,
+            "magnitude": 2778.4647527173934,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 545,
+            "magnitude": 0.029559587114433454,
+            "duration": 22
+          },
+          {
+            "kind": "grad_explode",
+            "step": 692,
+            "magnitude": 4821.385044035723,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 181,
+              "magnitude": 1694.0666910791742,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 189,
+              "magnitude": 29632.489892263846,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 416,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 382,
+              "magnitude": 0.030085589973776736,
+              "duration": 37
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 247,
+              "magnitude": 21.627435341522652,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 402,
+              "magnitude": 2385.072842563252,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.18625,
+          "time_goodput": 0.07008984157913176,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9523809523809523,
+          "time_goodput": 0.646410336465986,
+          "acc": 0.9365234375,
+          "loss": 0.22362053394317627,
+          "iterations": 840,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 1,
+          "checkpoints": 16,
+          "interventions": 6
+        },
+        "events": [
+          {
+            "step": 148,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 255,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 264,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 336,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 300, lr scale now 0.5]"
+          },
+          {
+            "step": 432,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 500,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 545,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 692,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 775,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.22625,
+            "time_goodput": 0.197237254340649,
+            "acc": 0.22265625,
+            "loss": 1.3895061016082764,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7231002491886851,
+            "acc": 0.919921875,
+            "loss": 0.23834002017974854,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.2375,
+            "time_goodput": 0.1294683990969499,
+            "acc": 0.22265625,
+            "loss": 555.548828125,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7230602260889702,
+            "acc": 0.921875,
+            "loss": 0.24548037350177765,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.52,
+            "time_goodput": 0.4976376847824813,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7216912695793467,
+            "acc": 0.921875,
+            "loss": 0.23888908326625824,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.40784341712286737,
+            "acc": 0.923828125,
+            "loss": 0.22945763170719147,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6337203428100713,
+            "acc": 0.9345703125,
+            "loss": 0.21909327805042267,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.31125,
+            "time_goodput": 0.28911183312209715,
+            "acc": 0.23828125,
+            "loss": 1.3877965211868286,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7321011731040601,
+            "acc": 0.923828125,
+            "loss": 0.22945763170719147,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 16,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.50375,
+            "time_goodput": 0.4607848218163853,
+            "acc": 0.22265625,
+            "loss": 1.3895061016082764,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9962640099626401,
+            "time_goodput": 0.8013972349168469,
+            "acc": 0.931640625,
+            "loss": 0.21295885741710663,
+            "iterations": 803,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "overhead_ms": 0.5783931874867676,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9371217493722606,
+          "acc": 0.9091796875,
+          "loss": 0.3093171715736389,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7244302913438198,
+          "acc": 0.9091796875,
+          "loss": 0.3093171715736389,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "lr_blowup",
+            "step": 172,
+            "magnitude": 21.882126454268434,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 252,
+            "magnitude": 473.07266897781676,
+            "duration": 1
+          },
+          {
+            "kind": "grad_explode",
+            "step": 362,
+            "magnitude": 7352.243604805709,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 453,
+            "magnitude": 411.10484812231715,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 590,
+            "magnitude": 0.021655212915297685,
+            "duration": 53
+          },
+          {
+            "kind": "nan_grad",
+            "step": 678,
+            "magnitude": null,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 491,
+              "magnitude": 1057.913077080411,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 473,
+              "magnitude": 4701.450090208398,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 203,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 156,
+              "magnitude": 0.04123314165973529,
+              "duration": 57
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 511,
+              "magnitude": 39.60096734313359,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 319,
+              "magnitude": 392.0719405033383,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.22,
+          "time_goodput": 0.09817301028980824,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9925558312655087,
+          "time_goodput": 0.6105189594243813,
+          "acc": 0.91796875,
+          "loss": 0.25742462277412415,
+          "iterations": 806,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 3,
+          "checkpoints": 17,
+          "interventions": 8
+        },
+        "events": [
+          {
+            "step": 172,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 252,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 250, lr scale now 0.5]"
+          },
+          {
+            "step": 362,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 453,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 499,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 590,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 616,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 642,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 678,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 744,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.61375,
+            "time_goodput": 0.5753617077646267,
+            "acc": 0.2509765625,
+            "loss": 1.3877893686294556,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.8115233491105814,
+            "acc": 0.908203125,
+            "loss": 0.3096587359905243,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.5925,
+            "time_goodput": 0.5499646219235704,
+            "acc": 0.2509765625,
+            "loss": 1.388196349143982,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7227803378368518,
+            "acc": 0.9111328125,
+            "loss": 0.3059326112270355,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.25375,
+            "time_goodput": 0.29219653964280456,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7243003287425995,
+            "acc": 0.9072265625,
+            "loss": 0.30672088265419006,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.3260885241976803,
+            "acc": 0.9091796875,
+            "loss": 0.3093171715736389,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.5791311709109134,
+            "acc": 0.912109375,
+            "loss": 0.29490846395492554,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 3,
+            "checkpoints": 17,
+            "interventions": 3
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.64,
+            "time_goodput": 0.7608967770404886,
+            "acc": 0.240234375,
+            "loss": 1.5713281631469727,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7209501596065585,
+            "acc": 0.9091796875,
+            "loss": 0.3093171715736389,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.4,
+            "time_goodput": 0.39110978255489515,
+            "acc": 0.2509765625,
+            "loss": 1.388180136680603,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.975609756097561,
+            "time_goodput": 0.7074052598919169,
+            "acc": 0.9033203125,
+            "loss": 0.29087644815444946,
+            "iterations": 820,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "overhead_ms": 0.6009959375484186,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9389462837501442,
+          "acc": 0.8955078125,
+          "loss": 0.34071657061576843,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.8118046295599054,
+          "acc": 0.8955078125,
+          "loss": 0.34071657061576843,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "grad_explode",
+            "step": 156,
+            "magnitude": 20517.02842275308,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 249,
+            "magnitude": 2745.94366239765,
+            "duration": 1
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 351,
+            "magnitude": 26.02930673007613,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 464,
+            "magnitude": 0.02031157145660512,
+            "duration": 49
+          },
+          {
+            "kind": "nan_grad",
+            "step": 572,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 653,
+            "magnitude": 1822.3019835641915,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 268,
+              "magnitude": 2490.074401018828,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 384,
+              "magnitude": 15785.343124684194,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 333,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 212,
+              "magnitude": 0.03380161527330434,
+              "duration": 49
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 429,
+              "magnitude": 24.879527457176525,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 163,
+              "magnitude": 1902.3164096977346,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.19625,
+          "time_goodput": 0.051827083476215355,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9913258983890955,
+          "time_goodput": 0.6277419111879149,
+          "acc": 0.8857421875,
+          "loss": 0.33096832036972046,
+          "iterations": 807,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 2,
+          "checkpoints": 16,
+          "interventions": 7
+        },
+        "events": [
+          {
+            "step": 156,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 249,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 351,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 381,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 464,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 490,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 572,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 581,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 653,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 650, lr scale now 0.5]"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.335,
+            "time_goodput": 0.3095118252944352,
+            "acc": 0.2666015625,
+            "loss": 1.3868743181228638,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7223652346882209,
+            "acc": 0.89453125,
+            "loss": 0.34252896904945374,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.48125,
+            "time_goodput": 0.4468024815497947,
+            "acc": 0.265625,
+            "loss": 217.1462860107422,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.8283988264783884,
+            "acc": 0.8935546875,
+            "loss": 0.35126936435699463,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.41625,
+            "time_goodput": 0.40949999434026796,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7271684701161147,
+            "acc": 0.8896484375,
+            "loss": 0.34883901476860046,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.368566442808259,
+            "acc": 0.8955078125,
+            "loss": 0.34071657061576843,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6212959678179492,
+            "acc": 0.88671875,
+            "loss": 0.34048551321029663,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.5425,
+            "time_goodput": 0.5042069740795398,
+            "acc": 0.2431640625,
+            "loss": 1.4312934875488281,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7403984744008647,
+            "acc": 0.8955078125,
+            "loss": 0.34071657061576843,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.205,
+            "time_goodput": 0.16199017148742292,
+            "acc": 0.265625,
+            "loss": 1.3882527351379395,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9828009828009828,
+            "time_goodput": 0.7696263359701824,
+            "acc": 0.8935546875,
+            "loss": 0.3077739179134369,
+            "iterations": 814,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "overhead_ms": 0.4150633125271952,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9385832212657941,
+          "acc": 0.9365234375,
+          "loss": 0.23102372884750366,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7279544574420391,
+          "acc": 0.9365234375,
+          "loss": 0.23102372884750366,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "data_stall",
+            "step": 159,
+            "magnitude": 0.03203838569878914,
+            "duration": 20
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 242,
+            "magnitude": 309.39851933033924,
+            "duration": 1
+          },
+          {
+            "kind": "grad_explode",
+            "step": 387,
+            "magnitude": 8597.438840503062,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 464,
+            "magnitude": 2072.015053475899,
+            "duration": 1
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 587,
+            "magnitude": 15.037814921547882,
+            "duration": 1
+          },
+          {
+            "kind": "nan_grad",
+            "step": 642,
+            "magnitude": null,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 271,
+              "magnitude": 404.22363960701944,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 541,
+              "magnitude": 18530.017012607877,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 572,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 680,
+              "magnitude": 0.02117886611772976,
+              "duration": 47
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 413,
+              "magnitude": 79.06067674837142,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 541,
+              "magnitude": 1149.2718497893893,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.30375,
+          "time_goodput": 0.15250418138896032,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9456264775413712,
+          "time_goodput": 0.6444780782191966,
+          "acc": 0.9443359375,
+          "loss": 0.2012360543012619,
+          "iterations": 846,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 1,
+          "checkpoints": 17,
+          "interventions": 6
+        },
+        "events": [
+          {
+            "step": 159,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 242,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 200, lr scale now 0.5]"
+          },
+          {
+            "step": 387,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 464,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 505,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 587,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 642,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 708,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.47125,
+            "time_goodput": 0.35777713597036537,
+            "acc": 0.431640625,
+            "loss": 1.1267883777618408,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7856484925648014,
+            "acc": 0.9365234375,
+            "loss": 0.23120976984500885,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.6775,
+            "time_goodput": 0.6319769457754989,
+            "acc": 0.251953125,
+            "loss": 53.16907501220703,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7315816645374313,
+            "acc": 0.935546875,
+            "loss": 0.23311235010623932,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.715,
+            "time_goodput": 0.6910974674859508,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7599005928335365,
+            "acc": 0.935546875,
+            "loss": 0.23096588253974915,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.4954191900798554,
+            "acc": 0.9365234375,
+            "loss": 0.23102372884750366,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.635867037146961,
+            "acc": 0.9404296875,
+            "loss": 0.23318248987197876,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.5175,
+            "time_goodput": 0.3804209102722799,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7958037885922292,
+            "acc": 0.9365234375,
+            "loss": 0.23102372884750366,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.6775,
+            "time_goodput": 0.6493326715188841,
+            "acc": 0.2509765625,
+            "loss": 1.3888713121414185,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9501187648456056,
+            "time_goodput": 0.6872376220151153,
+            "acc": 0.939453125,
+            "loss": 0.23275625705718994,
+            "iterations": 842,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "overhead_ms": 0.22237656244612936,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.93939746670848,
+          "acc": 0.95703125,
+          "loss": 0.14842809736728668,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7592691809639882,
+          "acc": 0.95703125,
+          "loss": 0.14842809736728668,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "grad_explode",
+            "step": 162,
+            "magnitude": 28465.43761507516,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 256,
+            "magnitude": 772.360045062118,
+            "duration": 1
+          },
+          {
+            "kind": "nan_grad",
+            "step": 363,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 489,
+            "magnitude": 39.26293203138121,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 552,
+            "magnitude": 951.6724529155588,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 646,
+            "magnitude": 0.049806584870779304,
+            "duration": 28
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 272,
+              "magnitude": 1138.5967081321448,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 544,
+              "magnitude": 28463.63560012187,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 296,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 227,
+              "magnitude": 0.021482629207665423,
+              "duration": 42
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 359,
+              "magnitude": 88.8612706825123,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 270,
+              "magnitude": 2588.3437815112798,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.20375,
+          "time_goodput": 0.06442483667495873,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9937888198757764,
+          "time_goodput": 0.7128908166230719,
+          "acc": 0.9619140625,
+          "loss": 0.13673998415470123,
+          "iterations": 805,
+          "skipped_updates": 2,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 2,
+          "checkpoints": 17,
+          "interventions": 6
+        },
+        "events": [
+          {
+            "step": 162,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 277,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 363,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 489,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 552,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 550, lr scale now 0.5]"
+          },
+          {
+            "step": 646,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 672,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.34125,
+            "time_goodput": 0.31527811335185096,
+            "acc": 0.40625,
+            "loss": 1.2004334926605225,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7230670211838498,
+            "acc": 0.95703125,
+            "loss": 0.14420074224472046,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.68125,
+            "time_goodput": 0.5176376812686286,
+            "acc": 0.267578125,
+            "loss": 37.85570526123047,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.719399749706288,
+            "acc": 0.958984375,
+            "loss": 0.14490953087806702,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.37,
+            "time_goodput": 0.5743475581845319,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7250095072373586,
+            "acc": 0.95703125,
+            "loss": 0.14574012160301208,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 16,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.45384969860854757,
+            "acc": 0.95703125,
+            "loss": 0.14842809736728668,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6378949667105721,
+            "acc": 0.953125,
+            "loss": 0.18371441960334778,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.45,
+            "time_goodput": 0.6027283804242245,
+            "acc": 0.23046875,
+            "loss": 2.8455889225006104,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.725754916624376,
+            "acc": 0.95703125,
+            "loss": 0.14842809736728668,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.33875,
+            "time_goodput": 0.29348892845850905,
+            "acc": 0.248046875,
+            "loss": 1.3869301080703735,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9732360097323601,
+            "time_goodput": 0.7459060347667419,
+            "acc": 0.9638671875,
+            "loss": 0.1310112327337265,
+            "iterations": 822,
+            "skipped_updates": 1,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "rollback",
+            "skip_update"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "overhead_ms": 0.1943739374866027,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9542529825921513,
+          "acc": 0.9228515625,
+          "loss": 0.22955690324306488,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7259315389871268,
+          "acc": 0.9228515625,
+          "loss": 0.22955690324306488,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "data_stall",
+            "step": 170,
+            "magnitude": 0.02267147798992825,
+            "duration": 58
+          },
+          {
+            "kind": "nan_grad",
+            "step": 260,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 365,
+            "magnitude": 536.4891428728504,
+            "duration": 1
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 456,
+            "magnitude": 55.69467789997799,
+            "duration": 1
+          },
+          {
+            "kind": "grad_explode",
+            "step": 573,
+            "magnitude": 18370.83679510775,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 692,
+            "magnitude": 859.676866744927,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 511,
+              "magnitude": 397.46234228512867,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 578,
+              "magnitude": 3925.9078490990937,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 669,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 485,
+              "magnitude": 0.027770369929661972,
+              "duration": 52
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 293,
+              "magnitude": 30.162567183230788,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 295,
+              "magnitude": 2360.829346967763,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.325,
+          "time_goodput": 0.2077756739831337,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9768009768009768,
+          "time_goodput": 0.6006393645916055,
+          "acc": 0.9287109375,
+          "loss": 0.18126067519187927,
+          "iterations": 819,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 3,
+          "checkpoints": 17,
+          "interventions": 8
+        },
+        "events": [
+          {
+            "step": 170,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 196,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 222,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 260,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 365,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 350, lr scale now 0.5]"
+          },
+          {
+            "step": 456,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 573,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 692,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 775,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.9464468627724513,
+            "acc": 0.9248046875,
+            "loss": 0.22123083472251892,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.724338751600292,
+            "acc": 0.9248046875,
+            "loss": 0.22123083472251892,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 0
+          },
+          "actions": []
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.72375,
+            "time_goodput": 0.6748940157565861,
+            "acc": 0.265625,
+            "loss": 4.1939849853515625,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7914100261634673,
+            "acc": 0.9248046875,
+            "loss": 0.22386568784713745,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.83625,
+            "time_goodput": 0.7913044320013609,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7701839583232216,
+            "acc": 0.9248046875,
+            "loss": 0.22651532292366028,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.34017498414561964,
+            "acc": 0.9228515625,
+            "loss": 0.22955690324306488,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6196054864386586,
+            "acc": 0.931640625,
+            "loss": 0.20164309442043304,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.3675,
+            "time_goodput": 0.2762568204528521,
+            "acc": 0.2275390625,
+            "loss": 1.5027523040771484,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7209720791884033,
+            "acc": 0.9228515625,
+            "loss": 0.22955690324306488,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.37,
+            "time_goodput": 0.3575997396319798,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9456264775413712,
+            "time_goodput": 0.7639609985009082,
+            "acc": 0.9267578125,
+            "loss": 0.18116652965545654,
+            "iterations": 846,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "overhead_ms": 0.6095481875007636,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9375377258779103,
+          "acc": 0.9140625,
+          "loss": 0.2876468896865845,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7636243330608978,
+          "acc": 0.9140625,
+          "loss": 0.2876468896865845,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "data_stall",
+            "step": 150,
+            "magnitude": 0.021899084896240623,
+            "duration": 42
+          },
+          {
+            "kind": "nan_grad",
+            "step": 256,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "grad_explode",
+            "step": 347,
+            "magnitude": 23011.988348855797,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 432,
+            "magnitude": 2685.472325183296,
+            "duration": 1
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 583,
+            "magnitude": 46.0876533844449,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 667,
+            "magnitude": 1696.4904259224713,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 559,
+              "magnitude": 732.6174453186046,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 468,
+              "magnitude": 18112.04144825385,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 289,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 421,
+              "magnitude": 0.04996421495724865,
+              "duration": 31
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 324,
+              "magnitude": 19.298631012647167,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 287,
+              "magnitude": 2370.219821764545,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.32,
+          "time_goodput": 0.13049522204523165,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.97442143727162,
+          "time_goodput": 0.6787605597160645,
+          "acc": 0.9072265625,
+          "loss": 0.29954031109809875,
+          "iterations": 821,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 2,
+          "checkpoints": 16,
+          "interventions": 7
+        },
+        "events": [
+          {
+            "step": 150,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 176,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 256,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 318,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 347,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 432,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 562,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 583,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 667,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 650, lr scale now 0.5]"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.71625,
+            "time_goodput": 0.6720874708798948,
+            "acc": 0.5068359375,
+            "loss": 1.150001883506775,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.785435451031645,
+            "acc": 0.9150390625,
+            "loss": 0.2914307117462158,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.58625,
+            "time_goodput": 0.5411710822623558,
+            "acc": 0.259765625,
+            "loss": 102.75422668457031,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7605820021645205,
+            "acc": 0.9130859375,
+            "loss": 0.2869245111942291,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.36125,
+            "time_goodput": 0.36037763979398707,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7237794152383873,
+            "acc": 0.91015625,
+            "loss": 0.291828453540802,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.4031800194442377,
+            "acc": 0.9140625,
+            "loss": 0.2876468896865845,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6226868918758103,
+            "acc": 0.912109375,
+            "loss": 0.2880253195762634,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.4175,
+            "time_goodput": 0.33801227043802956,
+            "acc": 0.2626953125,
+            "loss": 1.4045921564102173,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7935612193501741,
+            "acc": 0.9140625,
+            "loss": 0.2876468896865845,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.36,
+            "time_goodput": 0.24063563111590985,
+            "acc": 0.259765625,
+            "loss": 941924352.0,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.954653937947494,
+            "time_goodput": 0.7056026618049882,
+            "acc": 0.9130859375,
+            "loss": 0.2777804732322693,
+            "iterations": 838,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "overhead_ms": 0.594577937467875,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9377640841857157,
+          "acc": 0.94140625,
+          "loss": 0.20173963904380798,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.7895732594907506,
+          "acc": 0.94140625,
+          "loss": 0.20173963904380798,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "nan_grad",
+            "step": 162,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 260,
+            "magnitude": 320.1598777268656,
+            "duration": 1
+          },
+          {
+            "kind": "grad_explode",
+            "step": 348,
+            "magnitude": 4052.4780918633023,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 481,
+            "magnitude": 0.03963752758061783,
+            "duration": 56
+          },
+          {
+            "kind": "lr_blowup",
+            "step": 548,
+            "magnitude": 24.301457823600316,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 696,
+            "magnitude": 327.9669801317286,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 306,
+              "magnitude": 483.50109791084964,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 448,
+              "magnitude": 4222.253920911065,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 268,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 629,
+              "magnitude": 0.02105067995007167,
+              "duration": 38
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 584,
+              "magnitude": 20.72782537518369,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 490,
+              "magnitude": 1331.988094564276,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.2025,
+          "time_goodput": 0.04087858311678916,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9411764705882353,
+          "time_goodput": 0.599280448441353,
+          "acc": 0.9453125,
+          "loss": 0.16974672675132751,
+          "iterations": 850,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 3,
+          "checkpoints": 15,
+          "interventions": 8
+        },
+        "events": [
+          {
+            "step": 162,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 260,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 348,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 481,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 507,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 533,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 548,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 696,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 650, lr scale now 0.5]"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.39875,
+            "time_goodput": 0.3720584558501073,
+            "acc": 0.2421875,
+            "loss": 1.4214866161346436,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.827838083189093,
+            "acc": 0.939453125,
+            "loss": 0.19735127687454224,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.56125,
+            "time_goodput": 0.7732701931943913,
+            "acc": 0.2333984375,
+            "loss": 4.420251846313477,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7698535792762895,
+            "acc": 0.94140625,
+            "loss": 0.19570276141166687,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 16,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.335,
+            "time_goodput": 0.24867464839145637,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7214113357277464,
+            "acc": 0.943359375,
+            "loss": 0.19759319722652435,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.5632856500934762,
+            "acc": 0.94140625,
+            "loss": 0.20173963904380798,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6437286126602603,
+            "acc": 0.9443359375,
+            "loss": 0.17904308438301086,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.7375,
+            "time_goodput": 0.41087608993475216,
+            "acc": 0.24609375,
+            "loss": 1.407289981842041,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7945995452204412,
+            "acc": 0.94140625,
+            "loss": 0.20173963904380798,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.61375,
+            "time_goodput": 0.4449121463998758,
+            "acc": 0.2333984375,
+            "loss": 1.3913592100143433,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9512485136741974,
+            "time_goodput": 0.6927838800480624,
+            "acc": 0.9462890625,
+            "loss": 0.170453742146492,
+            "iterations": 841,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 9,
+      "overhead_ms": 0.5744941249474778,
+      "clean": {
+        "baseline": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.9401359929516303,
+          "acc": 0.927734375,
+          "loss": 0.26378756761550903,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 1.0,
+          "time_goodput": 0.8053276452196257,
+          "acc": 0.927734375,
+          "loss": 0.26378756761550903,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 17,
+          "interventions": 0
+        },
+        "identical_acc": true
+      },
+      "schedule": {
+        "headline": [
+          {
+            "kind": "lr_blowup",
+            "step": 177,
+            "magnitude": 75.85798563819456,
+            "duration": 1
+          },
+          {
+            "kind": "nan_grad",
+            "step": 246,
+            "magnitude": null,
+            "duration": 1
+          },
+          {
+            "kind": "weight_corrupt",
+            "step": 377,
+            "magnitude": 342.20902185015586,
+            "duration": 1
+          },
+          {
+            "kind": "loss_spike",
+            "step": 475,
+            "magnitude": 733.2367834394755,
+            "duration": 1
+          },
+          {
+            "kind": "data_stall",
+            "step": 558,
+            "magnitude": 0.028537103278508117,
+            "duration": 26
+          },
+          {
+            "kind": "grad_explode",
+            "step": 677,
+            "magnitude": 15475.26147295739,
+            "duration": 1
+          }
+        ],
+        "one_fault": {
+          "loss_spike (corrupt batch)": [
+            {
+              "kind": "loss_spike",
+              "step": 570,
+              "magnitude": 2038.5271088831278,
+              "duration": 1
+            }
+          ],
+          "grad_explode": [
+            {
+              "kind": "grad_explode",
+              "step": 171,
+              "magnitude": 13953.32014429319,
+              "duration": 1
+            }
+          ],
+          "nan_grad": [
+            {
+              "kind": "nan_grad",
+              "step": 383,
+              "magnitude": null,
+              "duration": 1
+            }
+          ],
+          "data_stall (40 slow fetches)": [
+            {
+              "kind": "data_stall",
+              "step": 333,
+              "magnitude": 0.02411413128016874,
+              "duration": 27
+            }
+          ],
+          "lr_blowup (scheduler bug)": [
+            {
+              "kind": "lr_blowup",
+              "step": 616,
+              "magnitude": 96.46630666291829,
+              "duration": 1
+            }
+          ],
+          "weight_corrupt (silent)": [
+            {
+              "kind": "weight_corrupt",
+              "step": 120,
+              "magnitude": 1217.9430033645092,
+              "duration": 1
+            }
+          ]
+        }
+      },
+      "headline": {
+        "baseline": {
+          "step_goodput": 0.2225,
+          "time_goodput": 0.12703281402440394,
+          "acc": 0.25,
+          "loss": null,
+          "iterations": 800,
+          "skipped_updates": 0,
+          "rollbacks": 0,
+          "lr_fixes": 0,
+          "stall_mitigations": 0,
+          "checkpoints": 0,
+          "interventions": 0
+        },
+        "doctor": {
+          "step_goodput": 0.9626955475330926,
+          "time_goodput": 0.7220617796217182,
+          "acc": 0.92578125,
+          "loss": 0.2363840490579605,
+          "iterations": 831,
+          "skipped_updates": 3,
+          "rollbacks": 1,
+          "lr_fixes": 1,
+          "stall_mitigations": 1,
+          "checkpoints": 16,
+          "interventions": 6
+        },
+        "events": [
+          {
+            "step": 177,
+            "kinds": [
+              "lr_drift"
+            ],
+            "action": "restore_lr",
+            "detail": "learning rate changed unexpectedly (scheduler bug or a bad override) -> restore the expected learning rate before the update is applied"
+          },
+          {
+            "step": 246,
+            "kinds": [
+              "nan_grad"
+            ],
+            "action": "skip_update",
+            "detail": "non-finite gradients from a finite loss: overflow/underflow in backward (e.g. log(0), division by zero, fp16 overflow) -> skip this update; consider gradient clipping or loss scaling"
+          },
+          {
+            "step": 377,
+            "kinds": [
+              "param_blowup"
+            ],
+            "action": "rollback",
+            "detail": "weights are blowing up (training is diverging) -> roll back to the last good checkpoint and lower the learning rate [restored step 350, lr scale now 0.5]"
+          },
+          {
+            "step": 475,
+            "kinds": [
+              "loss_spike",
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "outlier batch producing an exploding update (corrupt inputs or labels) -> skip this update so the weights are never touched"
+          },
+          {
+            "step": 550,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          },
+          {
+            "step": 558,
+            "kinds": [
+              "data_stall"
+            ],
+            "action": "reuse_last_batch",
+            "detail": "input pipeline stall: step time is dominated by waiting for data (slow storage or a hung loader worker) -> stop waiting on the slow source and reuse the last batch; probe again later"
+          },
+          {
+            "step": 677,
+            "kinds": [
+              "grad_explosion"
+            ],
+            "action": "skip_update",
+            "detail": "gradient explosion (learning rate too high or an unstable layer) -> skip this update; consider gradient clipping or a lower learning rate"
+          },
+          {
+            "step": 761,
+            "kinds": [
+              "loss_plateau"
+            ],
+            "action": "advisory",
+            "detail": "learning has stalled or converged -> stop early, or try a learning-rate decay (advisory only, no action taken)"
+          }
+        ]
+      },
+      "one_fault": {
+        "loss_spike (corrupt batch)": {
+          "base": {
+            "step_goodput": 0.7125,
+            "time_goodput": 0.5304600602618741,
+            "acc": 0.2197265625,
+            "loss": 1.390785574913025,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7210090568202127,
+            "acc": 0.9228515625,
+            "loss": 0.2695951759815216,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "grad_explode": {
+          "base": {
+            "step_goodput": 0.215,
+            "time_goodput": 0.19302937794674174,
+            "acc": 0.2197265625,
+            "loss": 178.1211395263672,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7230118863171432,
+            "acc": 0.92578125,
+            "loss": 0.26812827587127686,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "nan_grad": {
+          "base": {
+            "step_goodput": 0.47875,
+            "time_goodput": 0.2908723126156955,
+            "acc": 0.25,
+            "loss": null,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.9987515605493134,
+            "time_goodput": 0.7623779947782978,
+            "acc": 0.9267578125,
+            "loss": 0.2651100754737854,
+            "iterations": 801,
+            "skipped_updates": 1,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "skip_update"
+          ]
+        },
+        "data_stall (40 slow fetches)": {
+          "base": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.47261928043576,
+            "acc": 0.927734375,
+            "loss": 0.26378756761550903,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.6537918311059956,
+            "acc": 0.9228515625,
+            "loss": 0.2878669202327728,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 2,
+            "checkpoints": 17,
+            "interventions": 2
+          },
+          "actions": [
+            "reuse_last_batch"
+          ]
+        },
+        "lr_blowup (scheduler bug)": {
+          "base": {
+            "step_goodput": 0.77125,
+            "time_goodput": 0.8195563550215333,
+            "acc": 0.26953125,
+            "loss": 1.4490621089935303,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 1.0,
+            "time_goodput": 0.7567081401928507,
+            "acc": 0.927734375,
+            "loss": 0.26378756761550903,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 1,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "restore_lr"
+          ]
+        },
+        "weight_corrupt (silent)": {
+          "base": {
+            "step_goodput": 0.15125,
+            "time_goodput": 0.12620333777469145,
+            "acc": 0.2197265625,
+            "loss": 1.3907846212387085,
+            "iterations": 800,
+            "skipped_updates": 0,
+            "rollbacks": 0,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 0,
+            "interventions": 0
+          },
+          "doc": {
+            "step_goodput": 0.97442143727162,
+            "time_goodput": 0.7131271556990182,
+            "acc": 0.9228515625,
+            "loss": 0.23129813373088837,
+            "iterations": 821,
+            "skipped_updates": 0,
+            "rollbacks": 1,
+            "lr_fixes": 0,
+            "stall_mitigations": 0,
+            "checkpoints": 17,
+            "interventions": 1
+          },
+          "actions": [
+            "rollback"
+          ]
+        }
+      }
+    }
+  ]
+}

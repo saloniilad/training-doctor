@@ -11,7 +11,7 @@ class DoctorConfig:
 
     # --- detectors --------------------------------------------------------
     loss_spike_z: float = 8.0         # robust z-score above the rolling median ...
-    loss_spike_ratio: float = 1.5     # ... AND at least this multiple of the median
+    loss_spike_ratio: float = 8.0     # ... AND at least this multiple of the median
     grad_explosion_z: float = 8.0
     grad_explosion_ratio: float = 5.0
     param_blowup_z: float = 10.0
